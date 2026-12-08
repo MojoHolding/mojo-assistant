@@ -1,0 +1,33 @@
+# Virtualenvs
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local state
+.env
+chroma_db/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Live data sources
+.sync_state.json
+.env.bak*
+certs/
+logs/
+
+# Not part of the app (added for Git setup)
+_backup_*/
+Claude outputs/
+*.docx
+*.log
+.env.*
+!.env.example

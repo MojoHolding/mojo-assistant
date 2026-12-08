@@ -1,0 +1,25 @@
+# Core
+ollama>=0.5.0         # think= parameter
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+httpx>=0.27.0
+rich>=13.7.0          # console output of sync_tickets.py / check_sources.py
+
+# Past-ticket search
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+
+# easyJOB inventory (SQL Server)
+sqlalchemy>=2.0
+pyodbc>=5.0           # also needs "ODBC Driver 18 for SQL Server" installed on Windows
+
+# Web chat + Microsoft 365 login
+msal>=1.28
+itsdangerous>=2.1     # signed session cookie
+cryptography>=42      # make_cert.py
+
+# Tests
+pytest>=8.2.0
+sqlglot>=25       # T-SQL syntax check of the easyJOB queries
